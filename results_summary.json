@@ -1,0 +1,17 @@
+[
+  {
+    "lam": 1e-05,
+    "test_acc": 0.563,
+    "sparsity": 0.0
+  },
+  {
+    "lam": 0.0001,
+    "test_acc": 0.5647,
+    "sparsity": 0.0
+  },
+  {
+    "lam": 0.001,
+    "test_acc": 0.5666,
+    "sparsity": 0.0
+  }
+]
